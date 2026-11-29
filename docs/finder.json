@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T19:57:37.177Z",
-  "today": "2026-11-28",
+  "generatedAt": "2026-11-29T07:19:03.554Z",
+  "today": "2026-11-29",
   "hierarchy": [
     "exact",
     "curated",
@@ -3484,11 +3484,11 @@
         "name": "Heroes & Villains 50",
         "weeks": 20,
         "startDate": "2026-07-13",
-        "raceDate": "2026-11-28",
+        "raceDate": null,
         "price": 440,
         "plan": null,
-        "checkoutUrl": "https://www.hertrails.com/offers/kMjrpU3L/checkout",
-        "available": true
+        "checkoutUrl": null,
+        "available": false
       }
     },
     {
@@ -6112,7 +6112,7 @@
     {
       "id": "recBLEfe1jG7uj942",
       "name": "Heroes & Villains 50",
-      "raceDate": "2026-11-28",
+      "raceDate": null,
       "distance": 50,
       "elevation": 1000,
       "terrain": null,

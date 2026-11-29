@@ -1,30 +1,8 @@
 {
-  "generatedAt": "2026-11-28T19:57:37.177Z",
-  "today": "2026-11-28",
-  "count": 117,
+  "generatedAt": "2026-11-29T07:19:03.554Z",
+  "today": "2026-11-29",
+  "count": 116,
   "programs": [
-    {
-      "id": "recZ67WvNznFJo8G7",
-      "name": "Heroes & Villains 50",
-      "category": "50km events - tier allocation",
-      "location": "VIC, Australia",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": null,
-      "tier": "T1 Coast & Forest",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Coast and forest terrain with rolling, runnable climbing.",
-      "weeks": 20,
-      "raceDate": "2026-11-28",
-      "startDate": "2026-07-13",
-      "status": "in_progress",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/kMjrpU3L/checkout"
-    },
     {
       "id": "rec1RPISGtMGlVX5L",
       "name": "Kepler Challenge 60km",
