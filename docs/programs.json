@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:27:38.317Z",
-  "today": "2026-11-29",
+  "generatedAt": "2026-11-30T08:10:09.004Z",
+  "today": "2026-11-30",
   "count": 116,
   "programs": [
     {
@@ -645,7 +645,7 @@
       "weeks": 16,
       "raceDate": "2027-03-20",
       "startDate": "2026-11-30",
-      "status": "upcoming",
+      "status": "in_progress",
       "price": 399,
       "plan": "169 x 3 = $507",
       "canPurchase": true,
@@ -668,7 +668,7 @@
       "weeks": 16,
       "raceDate": "2027-03-20",
       "startDate": "2026-11-30",
-      "status": "upcoming",
+      "status": "in_progress",
       "price": 389,
       "plan": "110 x 4 = $440",
       "canPurchase": true,
@@ -690,7 +690,7 @@
       "weeks": 20,
       "raceDate": "2027-04-18",
       "startDate": "2026-11-30",
-      "status": "upcoming",
+      "status": "in_progress",
       "price": 440,
       "plan": null,
       "canPurchase": true,
