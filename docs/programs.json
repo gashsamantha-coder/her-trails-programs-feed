@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T08:10:09.004Z",
-  "today": "2026-11-30",
-  "count": 116,
+  "generatedAt": "2026-12-01T01:54:35.322Z",
+  "today": "2026-12-01",
+  "count": 121,
   "programs": [
     {
       "id": "rec1RPISGtMGlVX5L",
@@ -958,7 +958,7 @@
       "tagline": "20km skyrunning race from Bright. Fast, technical Victorian Alps course.",
       "weeks": 12,
       "raceDate": "2027-03-19",
-      "startDate": "2026-12-21",
+      "startDate": "2026-12-28",
       "status": "upcoming",
       "price": 169,
       "plan": "99 x 2 = $198",
@@ -2000,6 +2000,28 @@
       "checkoutUrl": "https://www.hertrails.com/offers/rJjwfsLU/checkout"
     },
     {
+      "id": "rec3nL9RogiHiQh3x",
+      "name": "Great North Walk Trail Running Festival 50",
+      "category": "50km events - tier allocation",
+      "location": "NSW, Australia",
+      "km": 50,
+      "distanceLabel": "50km",
+      "elevation": 1485,
+      "tier": "T2 Ranges",
+      "tags": [
+        "50km Trail Ultra"
+      ],
+      "tagline": "Ranges terrain with sustained climbing and long descents.",
+      "weeks": 20,
+      "raceDate": "2027-09-19",
+      "startDate": "2027-05-03",
+      "status": "upcoming",
+      "price": 440,
+      "plan": "129 x 4 = $516",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/8V3PnAyU/checkout"
+    },
+    {
       "id": "rec68vDTmDFeSW6rj",
       "name": "Run the Forest (Rotorua): Half Marathon 21K",
       "category": "Event Based Programs",
@@ -2086,6 +2108,28 @@
       "plan": null,
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/MFBNj7ro/checkout"
+    },
+    {
+      "id": "rec3ci4T7ZtmA6AYr",
+      "name": "Macedon Trail Run 50",
+      "category": "50km events - tier allocation",
+      "location": "VIC, Australia",
+      "km": 50,
+      "distanceLabel": "50km",
+      "elevation": 1945,
+      "tier": "T2 Ranges",
+      "tags": [
+        "50km Trail Ultra"
+      ],
+      "tagline": "Ranges terrain with sustained climbing and long descents.",
+      "weeks": 20,
+      "raceDate": "2027-10-03",
+      "startDate": "2027-05-17",
+      "status": "upcoming",
+      "price": 440,
+      "plan": "129 x 4 = $516",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/rmtTGhHu/checkout"
     },
     {
       "id": "recPusPgPsm7iUmxG",
@@ -2427,6 +2471,50 @@
       "checkoutUrl": "https://www.hertrails.com/offers/pJ4bCcNM/checkout"
     },
     {
+      "id": "recQsvsiozSkTPH6y",
+      "name": "Whaka Ultra 50K",
+      "category": "50km events - tier allocation",
+      "location": "Rotorua, Bay of Plenty",
+      "km": 50.2,
+      "distanceLabel": "50.2km",
+      "elevation": 2240,
+      "tier": "T2 Ranges",
+      "tags": [
+        "50km Trail Ultra"
+      ],
+      "tagline": "Ranges terrain with sustained climbing and long descents.",
+      "weeks": 20,
+      "raceDate": "2027-11-06",
+      "startDate": "2027-06-21",
+      "status": "upcoming",
+      "price": 480,
+      "plan": "160 x 3 = $480",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/p22MW2J6/checkout"
+    },
+    {
+      "id": "rechLd64einS6Ua83",
+      "name": "Marysville Marathon 50",
+      "category": "50km events - tier allocation",
+      "location": "VIC, Australia",
+      "km": 50,
+      "distanceLabel": "50km",
+      "elevation": 1700,
+      "tier": "T2 Ranges",
+      "tags": [
+        "50km Trail Ultra"
+      ],
+      "tagline": "Ranges terrain with sustained climbing and long descents.",
+      "weeks": 20,
+      "raceDate": "2027-11-07",
+      "startDate": "2027-06-21",
+      "status": "upcoming",
+      "price": 440,
+      "plan": null,
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/nCJFznkz/checkout"
+    },
+    {
       "id": "reckd54rsvsw9oe3A",
       "name": "Surf Coast Century 100K Relay (team of 4)",
       "category": "Event Based Programs",
@@ -2542,6 +2630,28 @@
       "plan": "195 x 3 = $585",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/WjmSeT6u/checkout"
+    },
+    {
+      "id": "reccW9lu7MbjhXNfn",
+      "name": "Queenstown Marathon: 42.2k",
+      "category": "Road Marathon",
+      "location": "Queenstown, Otago",
+      "km": 42.2,
+      "distanceLabel": "42.2km",
+      "elevation": 340,
+      "tier": null,
+      "tags": [
+        "Road Marathon"
+      ],
+      "tagline": "Starts at The Avenue, Millbrook Resort at 8:20am, heads through Arrowtown, around Lake Hayes, along the Arrow River, under the Old Shotover Bridge, via the Twin Rivers trail beside the Kawarau River, then through Queenstown Gardens to finish at Queenstown Recreation Ground.",
+      "weeks": 16,
+      "raceDate": "2027-11-13",
+      "startDate": "2027-07-26",
+      "status": "upcoming",
+      "price": 445,
+      "plan": "149 x 3 = $447",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/u9yhKV2W/checkout"
     },
     {
       "id": "recNcOpkQJWI2oNiZ",
