@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T01:54:35.322Z",
-  "today": "2026-12-01",
-  "count": 121,
+  "generatedAt": "2026-12-02T02:14:16.679Z",
+  "today": "2026-12-02",
+  "count": 114,
   "programs": [
     {
       "id": "rec1RPISGtMGlVX5L",
@@ -1034,28 +1034,6 @@
       "checkoutUrl": "https://www.hertrails.com/offers/aLFUiqEz/checkout"
     },
     {
-      "id": "recfj6avKfYlxbHsC",
-      "name": "Great Ocean Trail Ultra 45",
-      "category": "Recommended programs",
-      "location": "VIC, Australia",
-      "km": 45,
-      "distanceLabel": "45km",
-      "elevation": 1700,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-05-15",
-      "startDate": "2026-12-28",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/NLwJ3wJs/checkout"
-    },
-    {
       "id": "reczy0iBoo7J2B7sW",
       "name": "Ultra-Trail Australia: UTA50",
       "category": "Event Based Programs",
@@ -1076,7 +1054,7 @@
       "price": 489,
       "plan": "190 x 3 = $570",
       "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/vnpzvHhr/checkout"
+      "checkoutUrl": "https://www.hertrails.com/offers/NKg72LQB/checkout"
     },
     {
       "id": "rec4sz2FcGedjzMwA",
@@ -1170,50 +1148,6 @@
       "plan": "149 x 3 = $447",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/UsejcnH5/checkout"
-    },
-    {
-      "id": "rec5lEmgC7GGRXVhd",
-      "name": "Feral Pig Ultra 50",
-      "category": "50km events - tier allocation",
-      "location": "WA, Australia",
-      "km": 53,
-      "distanceLabel": "53km",
-      "elevation": 1290,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-06-12",
-      "startDate": "2027-01-25",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/AwH9y22H/checkout"
-    },
-    {
-      "id": "recliULW117vx4ztQ",
-      "name": "Yandina Five ’O’ - 50K",
-      "category": "Event Based Programs",
-      "location": "North Arm / Yandina, Sunshine Coast hinterland, QLD",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": 1600,
-      "tier": "T1-T2 borderline",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Course starts and finishes at Terella Brewing in North Arm, running through Mapleton National Park and adjoining private land, crossing bubbling creeks, passing a scenic lookout.",
-      "weeks": 20,
-      "raceDate": "2027-06-12",
-      "startDate": "2027-01-25",
-      "status": "upcoming",
-      "price": 450,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/bTrRLMGr/checkout"
     },
     {
       "id": "recfpWnofAOHYt7He",
@@ -1750,50 +1684,6 @@
       "checkoutUrl": "https://www.hertrails.com/offers/UsejcnH5/checkout"
     },
     {
-      "id": "reclpm53ipg9SkQjQ",
-      "name": "Coastal High 50",
-      "category": "50km events - tier allocation",
-      "location": "QLD, Australia",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": 1918,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-08-28",
-      "startDate": "2027-04-12",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/ELEcmMWz/checkout"
-    },
-    {
-      "id": "recdUBC4scVG0mqjp",
-      "name": "Wonderland Run 50",
-      "category": "50km events - tier allocation",
-      "location": "VIC, Australia",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": null,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-08-29",
-      "startDate": "2027-04-12",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/vrwXMzF2/checkout"
-    },
-    {
       "id": "recUdTgVC1VEqRHXM",
       "name": "Speight’s Taupo Marathon: 42.2K",
       "category": "Road Marathon",
@@ -2066,50 +1956,6 @@
       "checkoutUrl": "https://www.hertrails.com/offers/jm2v3dU4/checkout"
     },
     {
-      "id": "recJijgzI7tXaFCaf",
-      "name": "Lonely Mountain Ultra 50",
-      "category": "50km events - tier allocation",
-      "location": "NSW, Australia",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": 1900,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-09-25",
-      "startDate": "2027-05-10",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/Zvxo6pgb/checkout"
-    },
-    {
-      "id": "recx0VNH1k8f3jKVS",
-      "name": "Yurrebilla 56K",
-      "category": "50km events - tier allocation",
-      "location": "SA, Australia",
-      "km": 56,
-      "distanceLabel": "56km",
-      "elevation": 1865,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-09-26",
-      "startDate": "2027-05-10",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/MFBNj7ro/checkout"
-    },
-    {
       "id": "rec3ci4T7ZtmA6AYr",
       "name": "Macedon Trail Run 50",
       "category": "50km events - tier allocation",
@@ -2176,6 +2022,28 @@
       "plan": null,
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/Mm5rMXXK/checkout"
+    },
+    {
+      "id": "rec5lEmgC7GGRXVhd",
+      "name": "Feral Pig Ultra 50",
+      "category": "50km events - tier allocation",
+      "location": "WA, Australia",
+      "km": 53,
+      "distanceLabel": "53km",
+      "elevation": 1290,
+      "tier": "T2 Ranges",
+      "tags": [
+        "50km Trail Ultra"
+      ],
+      "tagline": "Ranges terrain with sustained climbing and long descents.",
+      "weeks": 20,
+      "raceDate": "2027-10-16",
+      "startDate": "2027-05-31",
+      "status": "upcoming",
+      "price": 440,
+      "plan": null,
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/AwH9y22H/checkout"
     },
     {
       "id": "reco91kGcwuW6V7Ld",
@@ -2491,28 +2359,6 @@
       "plan": "160 x 3 = $480",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/p22MW2J6/checkout"
-    },
-    {
-      "id": "rechLd64einS6Ua83",
-      "name": "Marysville Marathon 50",
-      "category": "50km events - tier allocation",
-      "location": "VIC, Australia",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": 1700,
-      "tier": "T2 Ranges",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "tagline": "Ranges terrain with sustained climbing and long descents.",
-      "weeks": 20,
-      "raceDate": "2027-11-07",
-      "startDate": "2027-06-21",
-      "status": "upcoming",
-      "price": 440,
-      "plan": null,
-      "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/nCJFznkz/checkout"
     },
     {
       "id": "reckd54rsvsw9oe3A",

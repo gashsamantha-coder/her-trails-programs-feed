@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:54:35.322Z",
+  "generatedAt": "2026-12-02T02:14:16.679Z",
   "skipped": [
     {
       "name": "Lakes Trail Festival 50",
@@ -116,6 +116,10 @@
     {
       "name": "Roller Coaster Run: 23km Double Loop",
       "why": "Race already run"
+    },
+    {
+      "name": "Lonely Mountain Ultra 50",
+      "why": "No race date"
     },
     {
       "name": "Roller Coaster Run: 12.4km",
@@ -242,6 +246,10 @@
       "why": "No customer checkout link"
     },
     {
+      "name": "Wonderland Run 50",
+      "why": "No race date"
+    },
+    {
       "name": "Backyard Ultra: Smurf's Backyard Ultra",
       "why": "No customer checkout link"
     },
@@ -262,7 +270,15 @@
       "why": "No customer checkout link"
     },
     {
+      "name": "Great Ocean Trail Ultra 45",
+      "why": "No race date"
+    },
+    {
       "name": "Her Strength",
+      "why": "No race date"
+    },
+    {
+      "name": "Marysville Marathon 50",
       "why": "No race date"
     },
     {
@@ -288,6 +304,14 @@
     {
       "name": "100km Trail Ultra Program 2025",
       "why": "Archived"
+    },
+    {
+      "name": "Yandina Five ’O’ - 50K",
+      "why": "No race date"
+    },
+    {
+      "name": "Coastal High 50",
+      "why": "No race date"
     },
     {
       "name": "50km Trail Ultra [Alpine & Technical - 2500m+]",
@@ -340,6 +364,10 @@
     {
       "name": "Backyard Ultra: Riverland Backyard Ultra",
       "why": "No customer checkout link"
+    },
+    {
+      "name": "Yurrebilla 56K",
+      "why": "No race date"
     },
     {
       "name": "Lactate Threshold & Training Zones | Micro-Course",
