@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:24:56.351Z",
+  "generatedAt": "2026-12-06T07:25:26.836Z",
   "skipped": [
     {
       "name": "Lakes Trail Festival 50",
@@ -8,6 +8,10 @@
     {
       "name": "Backyard Ultra: Wild Dog Backyard Ultra",
       "why": "No customer checkout link"
+    },
+    {
+      "name": "Kepler Challenge 60km",
+      "why": "Race already run"
     },
     {
       "name": "Backyard Endurance",

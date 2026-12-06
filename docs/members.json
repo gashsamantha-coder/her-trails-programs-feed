@@ -1,40 +1,8 @@
 {
-  "generatedAt": "2026-12-05T20:24:56.351Z",
-  "today": "2026-12-05",
-  "count": 141,
+  "generatedAt": "2026-12-06T07:25:26.836Z",
+  "today": "2026-12-06",
+  "count": 140,
   "programs": [
-    {
-      "id": "rec1RPISGtMGlVX5L",
-      "name": "Kepler Challenge 60km",
-      "sub": "Te Anau, Fiordland, Southland · 20 weeks",
-      "location": "Te Anau, Fiordland, Southland",
-      "tagline": null,
-      "startDateDisplay": "Jul 2026",
-      "distKm": "60km",
-      "km": 60,
-      "weeks": 20,
-      "dist": "ultra",
-      "cat": "Trail Ultra",
-      "cc": "#9b5e3a",
-      "event": "other",
-      "eventLabel": "Other",
-      "openDateISO": "2026-07-20",
-      "raceDateISO": "2026-12-05",
-      "raceDateDisplay": "Dec 2026",
-      "raceMonth": 12,
-      "startMonth": 7,
-      "elevGainDisplay": "1,350m",
-      "dur": "18-20",
-      "elev": "high",
-      "elevClass2": "Hilly",
-      "techRating": "Runnable",
-      "tier": null,
-      "tags": [
-        "60km Trail Ultra"
-      ],
-      "allin": true,
-      "link": "https://www.hertrails.com/offers/bU4dTsyF/checkout"
-    },
     {
       "id": "recNIn1Ufd9MpGgNu",
       "name": "Mt Buller SkyRun 45",
