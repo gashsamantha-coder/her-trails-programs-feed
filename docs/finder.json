@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T20:26:36.532Z",
-  "today": "2026-12-06",
+  "generatedAt": "2026-12-07T07:59:44.836Z",
+  "today": "2026-12-07",
   "hierarchy": [
     "exact",
     "curated",
@@ -4053,11 +4053,11 @@
         "name": "Mt Buller SkyRun 45",
         "weeks": 20,
         "startDate": "2026-07-20",
-        "raceDate": "2026-12-06",
+        "raceDate": null,
         "price": 440,
         "plan": null,
-        "checkoutUrl": "https://www.hertrails.com/offers/3iTvmUoL/checkout",
-        "available": true
+        "checkoutUrl": null,
+        "available": false
       }
     },
     {
@@ -6692,7 +6692,7 @@
     {
       "id": "recHaqPMIS1biCtkb",
       "name": "Mt Buller SkyRun 45",
-      "raceDate": "2026-12-06",
+      "raceDate": null,
       "distance": 44,
       "elevation": 2250,
       "terrain": null,
