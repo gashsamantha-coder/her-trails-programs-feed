@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:48:44.931Z",
-  "today": "2026-12-14",
+  "generatedAt": "2026-12-15T10:01:30.946Z",
+  "today": "2026-12-15",
   "count": 31,
   "events": [
     {
@@ -725,7 +725,7 @@
         {
           "name": "Redwoods Rush 27km (12 weeks)",
           "weeks": 12,
-          "start": "2026-12-14",
+          "start": null,
           "url": "https://www.hertrails.com/offers/odFg3zuF/checkout"
         }
       ]
@@ -1733,7 +1733,7 @@
         {
           "name": "Wilsons Prom 100km",
           "weeks": 20,
-          "start": "2026-12-14",
+          "start": null,
           "url": "https://www.hertrails.com/offers/MFjgTETZ/checkout"
         }
       ]
