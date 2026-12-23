@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:55:07.254Z",
+  "generatedAt": "2026-12-23T13:40:08.185Z",
   "today": "2026-12-23",
   "hierarchy": [
     "exact",
@@ -1043,7 +1043,7 @@
       "id": "recFPuxWk38Oj7uV1",
       "sourceRecordId": "recXZmpjhXXQV74xZ",
       "name": "Run the Forest (Rotorua): 10K",
-      "weeks": 12,
+      "weeks": 8,
       "description": null,
       "raceCategories": [],
       "terrainCategories": [],
@@ -1592,7 +1592,7 @@
         "weeks": 6,
         "startDate": null,
         "raceDate": null,
-        "price": 199,
+        "price": 220,
         "plan": "117 x 2 = $234",
         "checkoutUrl": "https://www.hertrails.com/offers/9op2yzwU/checkout",
         "available": true
@@ -2242,7 +2242,7 @@
         "weeks": 6,
         "startDate": null,
         "raceDate": null,
-        "price": 199,
+        "price": 149,
         "plan": "117 x 2 = $234",
         "checkoutUrl": "https://www.hertrails.com/offers/qrRJMnAn/checkout",
         "available": true
@@ -2869,7 +2869,7 @@
         "weeks": 20,
         "startDate": "2027-06-07",
         "raceDate": "2027-10-24",
-        "price": 499,
+        "price": 450,
         "plan": "147 x 4 = $588",
         "checkoutUrl": "https://www.hertrails.com/offers/md9m2zJ8/checkout",
         "available": true

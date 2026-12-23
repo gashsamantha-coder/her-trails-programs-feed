@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:55:07.254Z",
+  "generatedAt": "2026-12-23T13:40:08.185Z",
   "today": "2026-12-23",
   "count": 112,
   "programs": [
@@ -2084,7 +2084,7 @@
       "raceDate": "2027-10-24",
       "startDate": "2027-06-07",
       "status": "upcoming",
-      "price": 499,
+      "price": 450,
       "plan": "147 x 4 = $588",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/md9m2zJ8/checkout"
