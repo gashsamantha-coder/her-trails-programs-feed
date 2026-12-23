@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:00:04.628Z",
-  "today": "2026-12-22",
+  "generatedAt": "2026-12-23T05:55:07.254Z",
+  "today": "2026-12-23",
   "hierarchy": [
     "exact",
     "curated",
@@ -17,7 +17,7 @@
   "caveat": "Time-on-feet contributes only when the race has a populated band. Readiness guidance is advisory and configured separately.",
   "counts": {
     "races": 160,
-    "programs": 165,
+    "programs": 172,
     "calculatedPool": 11
   },
   "programs": [
@@ -154,6 +154,35 @@
         "plan": "149 x 3 = $447",
         "checkoutUrl": "https://www.hertrails.com/offers/u9yhKV2W/checkout",
         "available": true
+      }
+    },
+    {
+      "id": "rec2PrwhMJ6jlSr9N",
+      "sourceRecordId": "rec4PScS5x6OKolAq",
+      "name": "Micro Learning | Long Run Ready",
+      "weeks": null,
+      "description": "Five core lessons on planning the next scheduled long run: purpose, effort, fuelling, terrain, kit and reflection; includes a one-page Long Run Plan, checklist and post-run review.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "rec4PScS5x6OKolAq",
+        "name": "Micro Learning | Long Run Ready",
+        "weeks": null,
+        "startDate": null,
+        "raceDate": null,
+        "price": 39,
+        "plan": null,
+        "checkoutUrl": null,
+        "available": false
       }
     },
     {
@@ -708,6 +737,35 @@
       }
     },
     {
+      "id": "recBuvtu3A3K1gVbE",
+      "sourceRecordId": "recaUk7K9mavaMrCf",
+      "name": "Micro Learning | Iron and Fatigue for Runners",
+      "weeks": null,
+      "description": "Four core lessons on iron and fatigue, symptom and training patterns, and preparing for a conversation with a doctor. Includes Fatigue Notes, Blood Test Tracker and Appointment Prep. Education, not diagnosis or medical advice.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "recaUk7K9mavaMrCf",
+        "name": "Micro Learning | Iron and Fatigue for Runners",
+        "weeks": null,
+        "startDate": null,
+        "raceDate": null,
+        "price": 39,
+        "plan": null,
+        "checkoutUrl": null,
+        "available": false
+      }
+    },
+    {
       "id": "recCKmCJRW11f1tkF",
       "sourceRecordId": "rechICXvoWDFvcyvW",
       "name": "Her Strength",
@@ -1008,6 +1066,35 @@
         "plan": null,
         "checkoutUrl": "https://www.hertrails.com/offers/xuQwsuoA/checkout",
         "available": true
+      }
+    },
+    {
+      "id": "recFnqZCP6vaUqhiz",
+      "sourceRecordId": "recOFo1R8pzGMlld4",
+      "name": "Micro Learning | Strong at 40 Plus: Strength, Impact and Recovery",
+      "weeks": null,
+      "description": "Five core units for runners in perimenopause and beyond covering strength, impact, recovery, sleep, heat and fuelling, with a practical weekly planner.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "recOFo1R8pzGMlld4",
+        "name": "Micro Learning | Strong at 40 Plus: Strength, Impact and Recovery",
+        "weeks": null,
+        "startDate": null,
+        "raceDate": null,
+        "price": 59,
+        "plan": null,
+        "checkoutUrl": null,
+        "available": false
       }
     },
     {
@@ -1881,6 +1968,35 @@
       }
     },
     {
+      "id": "recQye06ANilxkDXj",
+      "sourceRecordId": "recMZYHs9VmcK22HS",
+      "name": "Micro Learning | Sleep School",
+      "weeks": 1,
+      "description": "A seven-day self-paced sleep challenge for women who run, with a practical challenge tracker and guidance to build a realistic routine around training and life.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "recMZYHs9VmcK22HS",
+        "name": "Micro Learning | Sleep School",
+        "weeks": 1,
+        "startDate": null,
+        "raceDate": null,
+        "price": 39,
+        "plan": null,
+        "checkoutUrl": "https://www.hertrails.com/offers/4wYDLqtY/checkout",
+        "available": true
+      }
+    },
+    {
       "id": "recR3ZPih96E4s1P4",
       "sourceRecordId": "recdJCOSxwlgFCoBc",
       "name": "Elephant Trail Race (ETR50)",
@@ -2403,6 +2519,35 @@
       "sale": null
     },
     {
+      "id": "recWif1UuUrbnwJjE",
+      "sourceRecordId": "recoe2MGX80qO7Akj",
+      "name": "Micro Learning | Fuelling Foundations",
+      "weeks": 4,
+      "description": "Four weekly lessons and printable tools to build a flexible training-day routine, practise fuelling key runs and plan race-day fuelling.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "recoe2MGX80qO7Akj",
+        "name": "Micro Learning | Fuelling Foundations",
+        "weeks": 4,
+        "startDate": null,
+        "raceDate": null,
+        "price": 59,
+        "plan": null,
+        "checkoutUrl": "https://www.hertrails.com/offers/k2jxYj8Q/checkout",
+        "available": true
+      }
+    },
+    {
       "id": "recXSDe9slIVr4Yw8",
       "sourceRecordId": "recTp9J2l55SFY6F7",
       "name": "Grampians Peaks Trail Ultra: 50K",
@@ -2612,6 +2757,35 @@
         "plan": "115 x 3 = $345",
         "checkoutUrl": "https://www.hertrails.com/offers/PyRFfEpr/checkout",
         "available": true
+      }
+    },
+    {
+      "id": "recayFewp76okorxj",
+      "sourceRecordId": "recGGzf2Pg87Q6cmU",
+      "name": "Micro Learning | Train, Adapt or Rest",
+      "weeks": null,
+      "description": "Six core lessons on readiness, cumulative load and recovery; before-and-after training check-ins and reusable readiness tools.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "recGGzf2Pg87Q6cmU",
+        "name": "Micro Learning | Train, Adapt or Rest",
+        "weeks": null,
+        "startDate": null,
+        "raceDate": null,
+        "price": 29,
+        "plan": null,
+        "checkoutUrl": null,
+        "available": false
       }
     },
     {
@@ -4495,6 +4669,35 @@
       "eligible": false,
       "priority": 999,
       "sale": null
+    },
+    {
+      "id": "recxpIfJAH7i3lClE",
+      "sourceRecordId": "recL2ggrleuoUuOTW",
+      "name": "Micro Learning | Make the Plan Fit",
+      "weeks": null,
+      "description": "Five core lessons on adapting training around work, family, travel and changing race plans. Includes My Week Map, Session Swap Guide, Multi-Race Planner and Return to Training Planner.",
+      "raceCategories": [],
+      "terrainCategories": [],
+      "distanceMin": null,
+      "distanceMax": null,
+      "elevationMin": null,
+      "elevationMax": null,
+      "technicality": [],
+      "timeOnFeet": [],
+      "tier50": [],
+      "eligible": false,
+      "priority": 999,
+      "sale": {
+        "sourceRecordId": "recL2ggrleuoUuOTW",
+        "name": "Micro Learning | Make the Plan Fit",
+        "weeks": null,
+        "startDate": null,
+        "raceDate": null,
+        "price": 39,
+        "plan": null,
+        "checkoutUrl": null,
+        "available": false
+      }
     },
     {
       "id": "recxzyfaunJwfzAqA",

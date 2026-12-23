@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:00:04.628Z",
+  "generatedAt": "2026-12-23T05:55:07.254Z",
   "skipped": [
     {
       "name": "Lakes Trail Festival 50",
@@ -30,8 +30,8 @@
       "why": "Race already run"
     },
     {
-      "name": "Long Run Ready | Prepare with purpose. Run with a plan.",
-      "why": "No customer checkout link"
+      "name": "Micro Learning | Long Run Ready",
+      "why": "No distance or duration"
     },
     {
       "name": "* All in Members* Half Trail Marathon: Foundations",
@@ -67,7 +67,7 @@
     },
     {
       "name": "Micro Learning | Train, Adapt or Rest",
-      "why": "No customer checkout link"
+      "why": "No distance or duration"
     },
     {
       "name": "Her Stride",
@@ -98,6 +98,10 @@
       "why": "No customer checkout link"
     },
     {
+      "name": "Micro Learning | Make the Plan Fit",
+      "why": "No distance or duration"
+    },
+    {
       "name": "Backyard Ultra: Gold Coast Backyard Ultra",
       "why": "No customer checkout link"
     },
@@ -120,6 +124,10 @@
     {
       "name": "* All in Members* 10km Trail Progressions",
       "why": "Member-only variant, not a program card"
+    },
+    {
+      "name": "Micro Learning | Strong at 40 Plus: Strength, Impact and Recovery",
+      "why": "No distance or duration"
     },
     {
       "name": "Backyard Ultra: MelbOURne Frontyard Ultra",
@@ -180,6 +188,10 @@
     {
       "name": "Ultra-Trail Kosciuszko by UTMB: Kosci100",
       "why": "Race already run"
+    },
+    {
+      "name": "Micro Learning | Iron and Fatigue for Runners",
+      "why": "No distance or duration"
     },
     {
       "name": "Rotorua Trail Festival 10K",
