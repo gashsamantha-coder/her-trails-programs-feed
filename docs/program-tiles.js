@@ -20,8 +20,8 @@
   // Known distance discrepancies under review. Do not present the incorrect cover.
   const mismatch = (name, data) =>
     (/noosa.*\b45\b/i.test(name) && /50\s*k?m?\b/i.test(data.title)) ||
-    (/(?:gpt|grampians peaks trail).*\b30\s*k?m?\b/i.test(name) && /\b33\b/i.test(data.title)) ||
-    (/hounslow.*\b43\b/i.test(name) && /\b42\b/i.test(data.title));
+    (/(?:gpt|grampians peaks trail).*\b30\s*k?m?\b/i.test(name) && /\b33(?:\s*k(?:m)?)?\b/i.test(data.title)) ||
+    (/hounslow.*\b43(?:\s*k(?:m)?)?\b/i.test(name) && /\b42(?:\s*k(?:m)?)?\b/i.test(data.title));
   fetch(source, { cache: 'no-cache', credentials: 'omit' })
     .then(r => { if (!r.ok) throw new Error('Offer artwork unavailable'); return r.json(); })
     .then(({tiles}) => {
