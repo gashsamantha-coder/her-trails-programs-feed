@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:58:28.486Z",
+  "generatedAt": "2026-12-24T13:45:56.370Z",
   "today": "2026-12-24",
   "count": 115,
   "programs": [
@@ -484,7 +484,9 @@
       "distanceLabel": "45km",
       "elevation": 1200,
       "tier": "T1 Coast & Forest",
-      "tags": [],
+      "tags": [
+        "42.2km Trail Marathon"
+      ],
       "tagline": "Coast and forest terrain with rolling, runnable climbing.",
       "weeks": 18,
       "raceDate": "2027-03-20",
@@ -2554,10 +2556,10 @@
       "elevation": 1555,
       "tier": null,
       "tags": [
-        "22km - 29km Trail Mid ",
+        "30km - 40km Trail Mid ",
         "Technical"
       ],
-      "tagline": "30km trail through the Grampians Peaks Trail covering sandstone ridges, rocky peaks, and native bushland in the Grampians National Park (Gariwerd). Point-to-point course.",
+      "tagline": "33km trail through the Grampians Peaks Trail covering sandstone ridges, rocky peaks and native bushland in Grampians National Park (Gariwerd). Point-to-point course.",
       "weeks": 14,
       "raceDate": "2027-11-07",
       "startDate": "2027-08-02",

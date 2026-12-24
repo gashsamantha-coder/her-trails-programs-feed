@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:58:28.486Z",
+  "generatedAt": "2026-12-24T13:45:56.370Z",
   "today": "2026-12-24",
   "count": 144,
   "programs": [
@@ -711,7 +711,9 @@
       "elevClass2": "Rolling",
       "techRating": "Moderate",
       "tier": "T1 Coast & Forest",
-      "tags": [],
+      "tags": [
+        "42.2km Trail Marathon"
+      ],
       "allin": true,
       "link": "https://www.hertrails.com/offers/zTm4U3UF/checkout"
     },
@@ -3679,7 +3681,7 @@
       "name": "Grampians Peaks Trail: GPT33 (33km)",
       "sub": "Dunkeld · 14 weeks",
       "location": "Dunkeld",
-      "tagline": "30km trail through the Grampians Peaks Trail covering sandstone ridges, rocky peaks, and native bushland in the Grampians National Park (Gariwerd). Point-to-point course.",
+      "tagline": "33km trail through the Grampians Peaks Trail covering sandstone ridges, rocky peaks and native bushland in Grampians National Park (Gariwerd). Point-to-point course.",
       "startDateDisplay": "Aug 2027",
       "distKm": "33km",
       "km": 33,
@@ -3701,7 +3703,7 @@
       "techRating": "Technical",
       "tier": null,
       "tags": [
-        "22km - 29km Trail Mid",
+        "30km - 40km Trail Mid",
         "Technical"
       ],
       "allin": true,
