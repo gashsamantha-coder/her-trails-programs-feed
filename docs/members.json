@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:14:08.636Z",
+  "generatedAt": "2026-12-24T05:17:51.586Z",
   "today": "2026-12-24",
   "count": 144,
   "programs": [
@@ -687,13 +687,13 @@
     },
     {
       "id": "recZg5CPfM9JlKO5t",
-      "name": "Noosa Ultra-Trail: 45",
+      "name": "Noosa Ultra-Trail: Mountain Marathon 45km",
       "sub": "Noosa · 18 weeks",
       "location": "Noosa",
       "tagline": "Coast and forest terrain with rolling, runnable climbing.",
       "startDateDisplay": "Nov 2026",
-      "distKm": "50km",
-      "km": 50,
+      "distKm": "45km",
+      "km": 45,
       "weeks": 18,
       "dist": "ultra",
       "cat": "Trail Ultra",
@@ -705,7 +705,7 @@
       "raceDateDisplay": "Mar 2027",
       "raceMonth": 3,
       "startMonth": 11,
-      "elevGainDisplay": "876m",
+      "elevGainDisplay": "1,200m",
       "dur": "18-20",
       "elev": "rolling",
       "elevClass2": "Rolling",
@@ -713,7 +713,7 @@
       "tier": "T1 Coast & Forest",
       "tags": [],
       "allin": true,
-      "link": "https://www.hertrails.com/offers/ubvvhgVv/checkout"
+      "link": "https://www.hertrails.com/offers/zTm4U3UF/checkout"
     },
     {
       "id": "recjP0T4whGmfqYqB",
@@ -2482,7 +2482,7 @@
       "event": "hounslow",
       "eventLabel": "Hounslow",
       "openDateISO": "2027-04-26",
-      "raceDateISO": "2027-09-12",
+      "raceDateISO": "2027-09-11",
       "raceDateDisplay": "Sep 2027",
       "raceMonth": 9,
       "startMonth": 4,
@@ -3676,7 +3676,7 @@
     },
     {
       "id": "rec2iEY5pjjfbdXsa",
-      "name": "Grampians Peaks Trail: 30km",
+      "name": "Grampians Peaks Trail: GPT33 (33km)",
       "sub": "Dunkeld · 14 weeks",
       "location": "Dunkeld",
       "tagline": "30km trail through the Grampians Peaks Trail covering sandstone ridges, rocky peaks, and native bushland in the Grampians National Park (Gariwerd). Point-to-point course.",

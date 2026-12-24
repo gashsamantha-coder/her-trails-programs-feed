@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:14:08.636Z",
+  "generatedAt": "2026-12-24T05:17:51.586Z",
   "today": "2026-12-24",
   "count": 115,
   "programs": [
@@ -477,12 +477,12 @@
     },
     {
       "id": "recZg5CPfM9JlKO5t",
-      "name": "Noosa Ultra-Trail: 45",
+      "name": "Noosa Ultra-Trail: Mountain Marathon 45km",
       "category": "Event Based Programs",
       "location": "Noosa",
-      "km": 50,
-      "distanceLabel": "50km",
-      "elevation": 876,
+      "km": 45,
+      "distanceLabel": "45km",
+      "elevation": 1200,
       "tier": "T1 Coast & Forest",
       "tags": [],
       "tagline": "Coast and forest terrain with rolling, runnable climbing.",
@@ -493,7 +493,7 @@
       "price": 450,
       "plan": "175 x 3 = $525",
       "canPurchase": true,
-      "checkoutUrl": "https://www.hertrails.com/offers/ubvvhgVv/checkout"
+      "checkoutUrl": "https://www.hertrails.com/offers/zTm4U3UF/checkout"
     },
     {
       "id": "recjP0T4whGmfqYqB",
@@ -1721,11 +1721,11 @@
       ],
       "tagline": "Starting at Allview Escape, runners make their way across the stony clifftops to the Grand Canyon, heading clockwise through the canyon to Evans Lookout, descending into carved canyon walls and swirling pools, then climbing back to Neates Glen and the Grand Canyon Aid Station before returning to Allview Escape for Round 2. The second part is the famous out-and-back to the Pinnacles via Perrys Lookdown, plunging into the Grose Wilderness to the Giant Blue Gum Forest, crossing Govetts Creek and ascending to Lockleys Pylon, traversing to the Pinnacles Aid Station, then returning up the steps of Perrys Lookdown to the finish.",
       "weeks": 20,
-      "raceDate": "2027-09-12",
+      "raceDate": "2027-09-11",
       "startDate": "2027-04-26",
       "status": "upcoming",
-      "price": 480,
-      "plan": "140 x 4 = $560",
+      "price": 420,
+      "plan": "159 x 3 = $477",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/NxhdsKNz/checkout"
     },
@@ -2546,7 +2546,7 @@
     },
     {
       "id": "rec2iEY5pjjfbdXsa",
-      "name": "Grampians Peaks Trail: 30km",
+      "name": "Grampians Peaks Trail: GPT33 (33km)",
       "category": "Event Based Programs",
       "location": "Dunkeld",
       "km": 33,
