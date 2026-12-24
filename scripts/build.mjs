@@ -492,6 +492,56 @@ await import('node:fs').then(fs => {
   fs.writeFileSync('docs/members-skipped.json', JSON.stringify({ generatedAt: payload.generatedAt, skipped: members.skipped }, null, 2));
   fs.writeFileSync('docs/finder.json', JSON.stringify(finder, null, 2));
 });
+
+// Offer artwork sync: use only published Kajabi offers already surfaced on the
+// public site or eligible for today's public program feed. Do not export internal
+// offer IDs, draft/legacy offers, member-only links, or expiring attachments.
+async function syncOfferTiles(publicRows, generatedAt) {
+  const fs = await import('node:fs');
+  const fields = {
+    url: 'fldnzRt7B6APTW17z', tile: 'fldQAtrVxp7Cc0lMJ',
+    status: 'fldcBWBlCRszs7w1p', title: 'fldzDNA4HNVgBBrSe',
+    name: 'fldRDu9YwIWuoRX6R'
+  };
+  const checkoutSlug = input => {
+    try {
+      const u = new URL(input);
+      if (u.protocol !== 'https:' || !['www.hertrails.com', 'hertrails.com'].includes(u.hostname)) return null;
+      return u.pathname.match(/^\/offers\/([A-Za-z0-9]+)\/checkout\/?$/)?.[1] || null;
+    } catch { return null; }
+  };
+  const validTile = input => {
+    try {
+      const u = new URL(input);
+      return u.protocol === 'https:' && u.hostname === 'kajabi-storefronts-production.kajabi-cdn.com' &&
+        u.pathname.includes('/2147642946/') && !/placeholder/i.test(u.pathname);
+    } catch { return false; }
+  };
+  const allow = new Set(JSON.parse(fs.readFileSync('config/public-offer-slugs.json', 'utf8')));
+  for (const row of publicRows) {
+    const slug = checkoutSlug(row.checkoutUrl);
+    if (slug) allow.add(slug);
+  }
+  // Public checkout identity confirmed, but the live page was blank. Keep out
+  // of artwork until its checkout is fixed and verified.
+  allow.delete('SWUAQH6Q');
+  const tiles = Object.create(null), duplicates = new Set();
+  for (const rec of await fetchTable('tblm7wReep6M5MKCa', Object.values(fields))) {
+    const f = rec.fields, slug = checkoutSlug(f[fields.url]);
+    if (!slug || !allow.has(slug) || String(f[fields.status] || '').toLowerCase() !== 'published' || !validTile(f[fields.tile])) continue;
+    const entry = { imageUrl: f[fields.tile], title: f[fields.title] || f[fields.name] || '' };
+    if (tiles[slug] && tiles[slug].imageUrl !== entry.imageUrl) duplicates.add(slug);
+    else tiles[slug] = entry;
+  }
+  for (const slug of duplicates) delete tiles[slug];
+  if (!Object.keys(tiles).length) throw new Error('No valid public offer artwork; keep last verified map');
+  const ordered = Object.fromEntries(Object.entries(tiles).sort(([a], [b]) => a.localeCompare(b)));
+  fs.writeFileSync('docs/offer-tiles.json', JSON.stringify({ generatedAt, count: Object.keys(ordered).length, tiles:ordered }, null, 2) + '\n');
+  console.log('Published ' + Object.keys(ordered).length + ' public offer artwork entries.');
+}
+try { await syncOfferTiles(rows, payload.generatedAt); }
+catch (error) { console.warn('Offer artwork refresh skipped (last verified map retained):', error.message); }
+
 console.log(`Published ${rows.length} public programs (skipped ${skipped.length}), ${members.rows.length} member programs (skipped ${members.skipped.length}), and ${finder.races.length} finder races.`);
 for (const s of skipped) console.log(`  public skip  ${s.name}  (${s.why})`);
 for (const s of members.skipped) console.log(`  member skip  ${s.name}  (${s.why})`);
