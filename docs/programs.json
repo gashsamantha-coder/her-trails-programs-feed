@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T22:52:33.509Z",
-  "today": "2026-12-23",
-  "count": 112,
+  "generatedAt": "2026-12-24T04:13:21.228Z",
+  "today": "2026-12-24",
+  "count": 115,
   "programs": [
     {
       "id": "recoJ7YuEQ4MNci4M",
@@ -2068,6 +2068,28 @@
       "checkoutUrl": "https://www.hertrails.com/offers/xuQwsuoA/checkout"
     },
     {
+      "id": "recT1TLPz11slkVqt",
+      "name": "Roller Coaster Run: 46K Double Loop",
+      "category": "Event Based Programs",
+      "location": "Dandenong Ranges",
+      "km": 46,
+      "distanceLabel": "46km",
+      "elevation": 2200,
+      "tier": "T2 Ranges",
+      "tags": [
+        "42.2km Trail Marathon"
+      ],
+      "tagline": "Two laps of the 23km loop through the Dandenong Ranges National Park, with the second loop run in reverse. Steep terrain through lush ferny forests with 2,000m total elevation gain. Start and finish at Kalorama Oval, Dandenong Ranges.",
+      "weeks": 18,
+      "raceDate": "2027-10-09",
+      "startDate": "2027-06-07",
+      "status": "upcoming",
+      "price": 460,
+      "plan": "180 x 3 = $540",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/D9FEuqZs/checkout"
+    },
+    {
       "id": "recQruHUL1508NKHG",
       "name": "Heysen / Deep Creek 50",
       "category": "Event Based Programs",
@@ -2178,6 +2200,28 @@
       "plan": "160 x 2 = $320",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/Fhbmq3pf/checkout"
+    },
+    {
+      "id": "recJZWWVt9AJwA01z",
+      "name": "Roller Coaster Run: 23km Double Loop",
+      "category": "Event Based Programs",
+      "location": "Dandenong Ranges",
+      "km": 23,
+      "distanceLabel": "23km",
+      "elevation": 1090,
+      "tier": null,
+      "tags": [
+        "21.1km Trail Half"
+      ],
+      "tagline": "Single 23km loop through the Dandenong Ranges National Park. Steep terrain with over 1,090m elevation gain through lush ferny forests. Start and finish at 1000 Steps, Dandenong Ranges.",
+      "weeks": 16,
+      "raceDate": "2027-10-09",
+      "startDate": "2027-06-21",
+      "status": "upcoming",
+      "price": 299,
+      "plan": "115 x 3 = $345",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/PVSmTNyD/checkout"
     },
     {
       "id": "recj0NjScucXoWJmt",
@@ -2384,6 +2428,28 @@
       "plan": "129 x 4 = $516",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/L3n9XfQH/checkout"
+    },
+    {
+      "id": "recKUH5lsRnfa63xP",
+      "name": "Roller Coaster Run: 12.4km",
+      "category": "Event Based Programs",
+      "location": "Dandenong Ranges",
+      "km": 12.4,
+      "distanceLabel": "12.4km",
+      "elevation": 574,
+      "tier": null,
+      "tags": [
+        "Trail Short (<20km)"
+      ],
+      "tagline": "The Roller Coaster 12km is a challenging twilight trail race through Victoria's Dandenong Ranges, starting from Kalorama Memorial Reserve. The course features steep singletrack climbs with punishing grades up to 35%, including the infamous Observatory Track, but rewards runners with sweeping Melbourne views from Burke's Lookout. After the peak, a fast and technical descent winds through lush fern rainforests and towering Mountain Ash trees before leading back to an energetic, party-vibe finish line. Aggressive trail running shoes are essential to tackle the loose terrain, and participants should expect a slower pace than standard road races due to the relentless \"roller coaster\" elevation profile.",
+      "weeks": 12,
+      "raceDate": "2027-10-09",
+      "startDate": "2027-07-19",
+      "status": "upcoming",
+      "price": 335,
+      "plan": "131 x 3 = $393",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/Hyt9pBcU/checkout"
     },
     {
       "id": "recGtn10HTB4TiH41",

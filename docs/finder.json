@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T22:52:33.509Z",
-  "today": "2026-12-23",
+  "generatedAt": "2026-12-24T04:13:21.228Z",
+  "today": "2026-12-24",
   "hierarchy": [
     "exact",
     "curated",
@@ -1118,12 +1118,12 @@
         "sourceRecordId": "recT1TLPz11slkVqt",
         "name": "Roller Coaster Run: 46K Double Loop",
         "weeks": 18,
-        "startDate": "2026-06-15",
-        "raceDate": null,
+        "startDate": "2027-06-07",
+        "raceDate": "2027-10-09",
         "price": 460,
         "plan": "180 x 3 = $540",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/D9FEuqZs/checkout",
+        "available": true
       }
     },
     {
@@ -1667,12 +1667,12 @@
         "sourceRecordId": "recKUH5lsRnfa63xP",
         "name": "Roller Coaster Run: 12.4km",
         "weeks": 12,
-        "startDate": "2026-07-27",
-        "raceDate": null,
+        "startDate": "2027-07-19",
+        "raceDate": "2027-10-09",
         "price": 335,
         "plan": "131 x 3 = $393",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/Hyt9pBcU/checkout",
+        "available": true
       }
     },
     {
@@ -4614,12 +4614,12 @@
         "sourceRecordId": "recJZWWVt9AJwA01z",
         "name": "Roller Coaster Run: 23km Double Loop",
         "weeks": 16,
-        "startDate": "2026-06-29",
-        "raceDate": null,
+        "startDate": "2027-06-21",
+        "raceDate": "2027-10-09",
         "price": 299,
         "plan": "115 x 3 = $345",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/PVSmTNyD/checkout",
+        "available": true
       }
     },
     {
@@ -7242,7 +7242,7 @@
     {
       "id": "recSo0HaT4Y8hKxNE",
       "name": "Roller Coaster Run: 12.4km",
-      "raceDate": null,
+      "raceDate": "2027-10-09",
       "distance": 12.4,
       "elevation": 574,
       "terrain": "Technical Trail",
@@ -7266,7 +7266,7 @@
     {
       "id": "recgWH89a4xUGrzXR",
       "name": "Roller Coaster Run: 23km Double Loop",
-      "raceDate": null,
+      "raceDate": "2027-10-09",
       "distance": 23,
       "elevation": 1090,
       "terrain": "Technical Trail",
@@ -7290,7 +7290,7 @@
     {
       "id": "recglUdcuh6vh5T8p",
       "name": "Roller Coaster Run: 46K Double Loop",
-      "raceDate": null,
+      "raceDate": "2027-10-09",
       "distance": 46,
       "elevation": 2200,
       "terrain": "Technical Trail",
@@ -7792,7 +7792,7 @@
     {
       "id": "rectgEFE6EqpwBPeL",
       "name": "Surf Coast Century 100K Relay (team of 4)",
-      "raceDate": null,
+      "raceDate": "2027-09-18",
       "distance": 25,
       "elevation": 450,
       "terrain": "Runnable Trail",
@@ -7816,7 +7816,7 @@
     {
       "id": "rec44t1AEtO6f7bug",
       "name": "Surf Coast Century Relay 100km (team of 2)",
-      "raceDate": null,
+      "raceDate": "2027-09-18",
       "distance": 100,
       "elevation": 2285,
       "terrain": "Coastal clifftop and singletrack",
@@ -7840,7 +7840,7 @@
     {
       "id": "rec9zNIcxrL0jV6kx",
       "name": "Surf Coast Century: 100K",
-      "raceDate": null,
+      "raceDate": "2027-09-18",
       "distance": 100,
       "elevation": 2300,
       "terrain": "Runnable Trail",
@@ -7864,7 +7864,7 @@
     {
       "id": "recXdbmdHyEhdVrIq",
       "name": "Surf Coast Century: 50K",
-      "raceDate": null,
+      "raceDate": "2027-09-18",
       "distance": 50,
       "elevation": 1205,
       "terrain": "Runnable Trail",

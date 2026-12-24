@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T22:52:33.509Z",
-  "today": "2026-12-23",
-  "count": 141,
+  "generatedAt": "2026-12-24T04:13:21.228Z",
+  "today": "2026-12-24",
+  "count": 144,
   "programs": [
     {
       "id": "recoJ7YuEQ4MNci4M",
@@ -2988,6 +2988,38 @@
       "link": "https://www.hertrails.com/offers/xuQwsuoA/checkout"
     },
     {
+      "id": "recT1TLPz11slkVqt",
+      "name": "Roller Coaster Run: 46K Double Loop",
+      "sub": "Dandenong Ranges · 18 weeks",
+      "location": "Dandenong Ranges",
+      "tagline": "Two laps of the 23km loop through the Dandenong Ranges National Park, with the second loop run in reverse. Steep terrain through lush ferny forests with 2,000m total elevation gain. Start and finish at Kalorama Oval, Dandenong Ranges.",
+      "startDateDisplay": "Jun 2027",
+      "distKm": "46km",
+      "km": 46,
+      "weeks": 18,
+      "dist": "ultra",
+      "cat": "Trail Ultra",
+      "cc": "#9b5e3a",
+      "event": "roller-coaster",
+      "eventLabel": "Roller Coaster",
+      "openDateISO": "2027-06-07",
+      "raceDateISO": "2027-10-09",
+      "raceDateDisplay": "Oct 2027",
+      "raceMonth": 10,
+      "startMonth": 6,
+      "elevGainDisplay": "2,200m",
+      "dur": "18-20",
+      "elev": "high",
+      "elevClass2": "Hilly",
+      "techRating": "Technical",
+      "tier": "T2 Ranges",
+      "tags": [
+        "42.2km Trail Marathon"
+      ],
+      "allin": true,
+      "link": "https://www.hertrails.com/offers/D9FEuqZs/checkout"
+    },
+    {
       "id": "recQruHUL1508NKHG",
       "name": "Heysen / Deep Creek 50",
       "sub": "Deep Creek, South Australia · 20 weeks",
@@ -3148,6 +3180,38 @@
       ],
       "allin": true,
       "link": "https://www.hertrails.com/offers/Fhbmq3pf/checkout"
+    },
+    {
+      "id": "recJZWWVt9AJwA01z",
+      "name": "Roller Coaster Run: 23km Double Loop",
+      "sub": "Dandenong Ranges · 16 weeks",
+      "location": "Dandenong Ranges",
+      "tagline": "Single 23km loop through the Dandenong Ranges National Park. Steep terrain with over 1,090m elevation gain through lush ferny forests. Start and finish at 1000 Steps, Dandenong Ranges.",
+      "startDateDisplay": "Jun 2027",
+      "distKm": "23km",
+      "km": 23,
+      "weeks": 16,
+      "dist": "mid",
+      "cat": "Trail Mid",
+      "cc": "#c45c33",
+      "event": "roller-coaster",
+      "eventLabel": "Roller Coaster",
+      "openDateISO": "2027-06-21",
+      "raceDateISO": "2027-10-09",
+      "raceDateDisplay": "Oct 2027",
+      "raceMonth": 10,
+      "startMonth": 6,
+      "elevGainDisplay": "1,090m",
+      "dur": "14-16",
+      "elev": "high",
+      "elevClass2": "Hilly",
+      "techRating": "Runnable",
+      "tier": null,
+      "tags": [
+        "21.1km Trail Half"
+      ],
+      "allin": true,
+      "link": "https://www.hertrails.com/offers/PVSmTNyD/checkout"
     },
     {
       "id": "recj0NjScucXoWJmt",
@@ -3444,6 +3508,38 @@
       ],
       "allin": true,
       "link": "https://www.hertrails.com/offers/L3n9XfQH/checkout"
+    },
+    {
+      "id": "recKUH5lsRnfa63xP",
+      "name": "Roller Coaster Run: 12.4km",
+      "sub": "Dandenong Ranges · 12 weeks",
+      "location": "Dandenong Ranges",
+      "tagline": "The Roller Coaster 12km is a challenging twilight trail race through Victoria's Dandenong Ranges, starting from Kalorama Memorial Reserve. The course features steep singletrack climbs with punishing grades up to 35%, including the infamous Observatory Track, but rewards runners with sweeping Melbourne views from Burke's Lookout. After the peak, a fast and technical descent winds through lush fern rainforests and towering Mountain Ash trees before leading back to an energetic, party-vibe finish line. Aggressive trail running shoes are essential to tackle the loose terrain, and participants should expect a slower pace than standard road races due to the relentless \"roller coaster\" elevation profile.",
+      "startDateDisplay": "Jul 2027",
+      "distKm": "12.4km",
+      "km": 12.4,
+      "weeks": 12,
+      "dist": "short",
+      "cat": "5 to 10km",
+      "cc": "#7a9b7a",
+      "event": "roller-coaster",
+      "eventLabel": "Roller Coaster",
+      "openDateISO": "2027-07-19",
+      "raceDateISO": "2027-10-09",
+      "raceDateDisplay": "Oct 2027",
+      "raceMonth": 10,
+      "startMonth": 7,
+      "elevGainDisplay": "574m",
+      "dur": "12",
+      "elev": "rolling",
+      "elevClass2": "Rolling",
+      "techRating": "Runnable",
+      "tier": null,
+      "tags": [
+        "Trail Short (<20km)"
+      ],
+      "allin": true,
+      "link": "https://www.hertrails.com/offers/Hyt9pBcU/checkout"
     },
     {
       "id": "recGtn10HTB4TiH41",
