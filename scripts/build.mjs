@@ -522,13 +522,16 @@ async function syncOfferTiles(publicRows, generatedAt) {
     const slug = checkoutSlug(row.checkoutUrl);
     if (slug) allow.add(slug);
   }
-  // Public checkout identity confirmed, but the live page was blank. Keep out
-  // of artwork until its checkout is fixed and verified.
-  allow.delete('SWUAQH6Q');
+  // Peri Framework Bundle checkout was rebuilt and verified live on 24 Dec 2026.
+  // This is evergreen, so it is not in the race-feed rows.
+  allow.add('SWUAQH6Q');
   const tiles = Object.create(null), duplicates = new Set();
   for (const rec of await fetchTable('tblm7wReep6M5MKCa', Object.values(fields))) {
     const f = rec.fields, slug = checkoutSlug(f[fields.url]);
     if (!slug || !allow.has(slug) || String(f[fields.status] || '').toLowerCase() !== 'published' || !validTile(f[fields.tile])) continue;
+    // Reject the obsolete 42km Hounslow image, even after the title is corrected.
+    // A replacement 43km asset will flow through automatically when recorded.
+    if (slug === 'NxhdsKNz' && f[fields.tile].includes('1b14dab-cff-20d4-c2cd-eda128a5d3cc_Offers_Tiles_14_.png')) continue;
     const entry = { imageUrl: f[fields.tile], title: f[fields.title] || f[fields.name] || '' };
     if (tiles[slug] && tiles[slug].imageUrl !== entry.imageUrl) duplicates.add(slug);
     else tiles[slug] = entry;
