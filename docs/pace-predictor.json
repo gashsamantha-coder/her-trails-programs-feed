@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:16:24.522Z",
+  "generatedAt": "2026-12-28T16:44:24.706Z",
   "today": "2026-12-28",
   "count": 31,
   "events": [
@@ -1540,7 +1540,14 @@
           "type": "technical"
         }
       ],
-      "programs": []
+      "programs": [
+        {
+          "name": "Ultra-Trail Australia: UTA50",
+          "weeks": 20,
+          "start": "2026-12-28",
+          "url": "https://www.hertrails.com/offers/NKg72LQB/checkout"
+        }
+      ]
     },
     {
       "id": "uta-miler",
