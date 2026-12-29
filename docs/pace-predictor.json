@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T16:44:24.706Z",
-  "today": "2026-12-28",
+  "generatedAt": "2026-12-29T01:49:03.942Z",
+  "today": "2026-12-29",
   "count": 31,
   "events": [
     {
@@ -152,7 +152,7 @@
         {
           "name": "Buffalo Twilight 10km - 12 weeks",
           "weeks": 12,
-          "start": "2026-12-28",
+          "start": null,
           "url": "https://www.hertrails.com/offers/R3FM7abn/checkout"
         }
       ]
@@ -1468,7 +1468,7 @@
         {
           "name": "Ultra-Trail Australia: UTA100",
           "weeks": 20,
-          "start": "2026-12-28",
+          "start": null,
           "url": "https://www.hertrails.com/offers/aLFUiqEz/checkout"
         }
       ]
@@ -1544,7 +1544,7 @@
         {
           "name": "Ultra-Trail Australia: UTA50",
           "weeks": 20,
-          "start": "2026-12-28",
+          "start": null,
           "url": "https://www.hertrails.com/offers/NKg72LQB/checkout"
         }
       ]
