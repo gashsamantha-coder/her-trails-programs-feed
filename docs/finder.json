@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:26:31.071Z",
+  "generatedAt": "2026-12-31T23:30:49.606Z",
   "today": "2026-12-31",
   "hierarchy": [
     "exact",
@@ -71,12 +71,12 @@
         "sourceRecordId": "recaJxOlc4xHHs937",
         "name": "Ultra-Trail Kosciuszko by UTMB: Kosci100",
         "weeks": 20,
-        "startDate": "2026-07-13",
-        "raceDate": null,
+        "startDate": "2027-07-12",
+        "raceDate": "2027-11-26",
         "price": 490,
         "plan": "195 x 3 = $585",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/frvKyC9N/checkout",
+        "available": true
       }
     },
     {
@@ -438,12 +438,12 @@
         "sourceRecordId": "reco3HyosgpTLHMqJ",
         "name": "Ultra-Trail Kosciuszko by UTMB: Kosci30",
         "weeks": 14,
-        "startDate": "2026-08-24",
-        "raceDate": null,
+        "startDate": "2027-08-23",
+        "raceDate": "2027-11-25",
         "price": 350,
         "plan": "130 x 3 = $390",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/Gt8bHS3M/checkout",
+        "available": true
       }
     },
     {
@@ -670,8 +670,8 @@
         "sourceRecordId": "rec81SP6FrnueEDtz",
         "name": "Coastal Classic: 30km",
         "weeks": 12,
-        "startDate": "2026-06-15",
-        "raceDate": null,
+        "startDate": "2027-06-14",
+        "raceDate": "2027-09-04",
         "price": 335,
         "plan": "131 x 3 = $393",
         "checkoutUrl": null,
@@ -1930,12 +1930,12 @@
         "sourceRecordId": "recYIEWvEboOSia2a",
         "name": "Heysen Trail Ultra: 115km",
         "weeks": 24,
-        "startDate": "2026-05-11",
-        "raceDate": null,
+        "startDate": "2027-05-10",
+        "raceDate": "2027-10-23",
         "price": 499,
         "plan": "147 x 4 = $588",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/XpQqMw28/checkout",
+        "available": true
       }
     },
     {
@@ -2645,12 +2645,12 @@
         "sourceRecordId": "recTwdTPS6KtCYT00",
         "name": "Ultra-Trail Kosciuszko by UTMB: Kosci50",
         "weeks": 20,
-        "startDate": "2026-07-13",
-        "raceDate": null,
+        "startDate": "2027-07-12",
+        "raceDate": "2027-11-25",
         "price": 495,
         "plan": "195 x 3 = $585",
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/TenXYSfk/checkout",
+        "available": true
       }
     },
     {
@@ -3657,12 +3657,12 @@
         "sourceRecordId": "recZ67WvNznFJo8G7",
         "name": "Heroes & Villains 50",
         "weeks": 20,
-        "startDate": "2026-07-13",
-        "raceDate": null,
+        "startDate": "2027-07-12",
+        "raceDate": "2027-11-27",
         "price": 440,
         "plan": null,
-        "checkoutUrl": null,
-        "available": false
+        "checkoutUrl": "https://www.hertrails.com/offers/kMjrpU3L/checkout",
+        "available": true
       }
     },
     {

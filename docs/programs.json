@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T14:26:31.071Z",
+  "generatedAt": "2026-12-31T23:30:49.606Z",
   "today": "2026-12-31",
-  "count": 115,
+  "count": 121,
   "programs": [
     {
       "id": "recoJ7YuEQ4MNci4M",
@@ -1914,6 +1914,28 @@
       "checkoutUrl": "https://www.hertrails.com/offers/jm2v3dU4/checkout"
     },
     {
+      "id": "recYIEWvEboOSia2a",
+      "name": "Heysen Trail Ultra: 115km",
+      "category": "Recommended programs",
+      "location": "Meadows to Victor Harbor, Fleurieu Peninsula, SA",
+      "km": 115,
+      "distanceLabel": "115km",
+      "elevation": 2481,
+      "tier": null,
+      "tags": [
+        ">100km Trail Ultra "
+      ],
+      "tagline": "Point-to-point 115km along the iconic Heysen Trail from Rocky Creek to Victor Harbor, South Australia. Route includes paddocks, country roads, pine forests, beaches, and the hilly Yultie and Myponga singletrack. Finishes at Heysen Village on the Esplanade, Victor Harbor.",
+      "weeks": 24,
+      "raceDate": "2027-10-23",
+      "startDate": "2027-05-10",
+      "status": "upcoming",
+      "price": 499,
+      "plan": "147 x 4 = $588",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/XpQqMw28/checkout"
+    },
+    {
       "id": "rec3ci4T7ZtmA6AYr",
       "name": "Macedon Trail Run 50",
       "category": "50km events - tier allocation",
@@ -2432,6 +2454,76 @@
       "checkoutUrl": "https://www.hertrails.com/offers/L3n9XfQH/checkout"
     },
     {
+      "id": "recTwdTPS6KtCYT00",
+      "name": "Ultra-Trail Kosciuszko by UTMB: Kosci50",
+      "category": "Event Based Programs",
+      "location": "Snowy Mountains",
+      "km": 50.3,
+      "distanceLabel": "50.3km",
+      "elevation": 1355,
+      "tier": "T2 Ranges",
+      "tags": [
+        "50km Trail Ultra",
+        "HT Pinnacle Event"
+      ],
+      "tagline": "50km race starting and finishing at Friday Flat, Thredbo, Kosciuszko National Park. Start time 7:00am. Alpine trails through the Snowy Mountains, 1,626m elevation gain. Event page / entry info: https://kosciuszko.utmb.world/runners/entry-info",
+      "weeks": 20,
+      "raceDate": "2027-11-25",
+      "startDate": "2027-07-12",
+      "status": "upcoming",
+      "price": 495,
+      "plan": "195 x 3 = $585",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/TenXYSfk/checkout"
+    },
+    {
+      "id": "recaJxOlc4xHHs937",
+      "name": "Ultra-Trail Kosciuszko by UTMB: Kosci100",
+      "category": "Event Based Programs",
+      "location": "Snowy Mountains",
+      "km": 105.6,
+      "distanceLabel": "105.6km",
+      "elevation": 2973,
+      "tier": null,
+      "tags": [
+        ">100km Trail Ultra ",
+        "Mountain",
+        "Technical",
+        "HT Pinnacle Event"
+      ],
+      "tagline": "100km race starting and finishing at Friday Flat, Thredbo, Kosciuszko National Park. Start time 7:30am. Kosci100 is a runnable alpine 100K. The program is built to develop aerobic durability first, then layer in the skills that determine whether an amateur athlete can keep moving well for up to 28 hours: fuelling, power hiking, low-light confidence, alpine kit fluency, downhill resilience, decision-making under fatigue and energy availability protection. This is not a mileage contest. It is a 20-week progression in becoming organised, durable, fuelled and calm enough to execute a long alpine race.",
+      "weeks": 20,
+      "raceDate": "2027-11-26",
+      "startDate": "2027-07-12",
+      "status": "upcoming",
+      "price": 490,
+      "plan": "195 x 3 = $585",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/frvKyC9N/checkout"
+    },
+    {
+      "id": "recZ67WvNznFJo8G7",
+      "name": "Heroes & Villains 50",
+      "category": "50km events - tier allocation",
+      "location": "VIC, Australia",
+      "km": 50,
+      "distanceLabel": "50km",
+      "elevation": null,
+      "tier": "T1 Coast & Forest",
+      "tags": [
+        "50km Trail Ultra"
+      ],
+      "tagline": "Coast and forest terrain with rolling, runnable climbing.",
+      "weeks": 20,
+      "raceDate": "2027-11-27",
+      "startDate": "2027-07-12",
+      "status": "upcoming",
+      "price": 440,
+      "plan": null,
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/kMjrpU3L/checkout"
+    },
+    {
       "id": "recKUH5lsRnfa63xP",
       "name": "Roller Coaster Run: 12.4km",
       "category": "Event Based Programs",
@@ -2500,6 +2592,28 @@
       "plan": "195 x 3 = $585",
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/WjmSeT6u/checkout"
+    },
+    {
+      "id": "rec1RPISGtMGlVX5L",
+      "name": "Kepler Challenge 60km",
+      "category": "Event Based Programs",
+      "location": "Te Anau, Fiordland, Southland",
+      "km": 60,
+      "distanceLabel": "60km",
+      "elevation": 1350,
+      "tier": null,
+      "tags": [
+        "60km Trail Ultra"
+      ],
+      "tagline": null,
+      "weeks": 20,
+      "raceDate": "2027-12-04",
+      "startDate": "2027-07-19",
+      "status": "upcoming",
+      "price": 500,
+      "plan": "169 x 3 = $507",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/bU4dTsyF/checkout"
     },
     {
       "id": "reccW9lu7MbjhXNfn",
@@ -2590,6 +2704,29 @@
       "plan": null,
       "canPurchase": true,
       "checkoutUrl": "https://www.hertrails.com/offers/Htai82FB/checkout"
+    },
+    {
+      "id": "reco3HyosgpTLHMqJ",
+      "name": "Ultra-Trail Kosciuszko by UTMB: Kosci30",
+      "category": "Event Based Programs",
+      "location": "Perisher to Thredbo, Snowy Mountains, NSW",
+      "km": 33,
+      "distanceLabel": "33km",
+      "elevation": 596,
+      "tier": null,
+      "tags": [
+        "30km - 40km Trail Mid ",
+        "HT Pinnacle Event"
+      ],
+      "tagline": "32km trail race in Thredbo, Kosciuszko National Park. Shorter distance option through the Snowy Mountains with alpine trails and mountain scenery.",
+      "weeks": 14,
+      "raceDate": "2027-11-25",
+      "startDate": "2027-08-23",
+      "status": "upcoming",
+      "price": 350,
+      "plan": "130 x 3 = $390",
+      "canPurchase": true,
+      "checkoutUrl": "https://www.hertrails.com/offers/Gt8bHS3M/checkout"
     }
   ]
 }
