@@ -1,40 +1,8 @@
 {
-  "generatedAt": "2026-12-31T23:30:49.606Z",
-  "today": "2026-12-31",
-  "count": 150,
+  "generatedAt": "2027-01-01T06:45:14.967Z",
+  "today": "2027-01-01",
+  "count": 149,
   "programs": [
-    {
-      "id": "recoJ7YuEQ4MNci4M",
-      "name": "NYE Rock Around the Clock 50",
-      "sub": "VIC, Australia · 20 weeks",
-      "location": "VIC, Australia",
-      "tagline": "Coast and forest terrain with rolling, runnable climbing.",
-      "startDateDisplay": "Aug 2026",
-      "distKm": "50km",
-      "km": 50,
-      "weeks": 20,
-      "dist": "ultra",
-      "cat": "Trail Ultra",
-      "cc": "#9b5e3a",
-      "event": "other",
-      "eventLabel": "Other",
-      "openDateISO": "2026-08-17",
-      "raceDateISO": "2026-12-31",
-      "raceDateDisplay": "Dec 2026",
-      "raceMonth": 12,
-      "startMonth": 8,
-      "elevGainDisplay": "",
-      "dur": "18-20",
-      "elev": "rolling",
-      "elevClass2": "Rolling",
-      "techRating": "Moderate",
-      "tier": "T1 Coast & Forest",
-      "tags": [
-        "50km Trail Ultra"
-      ],
-      "allin": true,
-      "link": "https://www.hertrails.com/offers/YvNeBKbB/checkout"
-    },
     {
       "id": "rec10h1BwdyNMWVDw",
       "name": "Yaberoo Trail Ultra 50",

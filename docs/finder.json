@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:30:49.606Z",
-  "today": "2026-12-31",
+  "generatedAt": "2027-01-01T06:45:14.967Z",
+  "today": "2027-01-01",
   "hierarchy": [
     "exact",
     "curated",
@@ -3138,11 +3138,11 @@
         "name": "NYE Rock Around the Clock 50",
         "weeks": 20,
         "startDate": "2026-08-17",
-        "raceDate": "2026-12-31",
+        "raceDate": null,
         "price": 440,
         "plan": null,
-        "checkoutUrl": "https://www.hertrails.com/offers/YvNeBKbB/checkout",
-        "available": true
+        "checkoutUrl": null,
+        "available": false
       }
     },
     {
@@ -7080,7 +7080,7 @@
     {
       "id": "recPxsnwhULjpPooL",
       "name": "NYE Rock Around the Clock 50",
-      "raceDate": "2026-12-31",
+      "raceDate": null,
       "distance": 50,
       "elevation": null,
       "terrain": null,
